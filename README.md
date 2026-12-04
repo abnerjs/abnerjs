@@ -24,7 +24,7 @@
         <a href="https://www.abnerjs.dev/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://shieldcn.dev/badge/Portf%C3%B3lio-abnerjs.dev-222.svg?size=default&amp;logo=lu%3AGlobe&amp;logoColor=ffffff&amp;mode=dark"><img alt="badge" src="https://shieldcn.dev/badge/Portf%C3%B3lio-abnerjs.dev-222.svg?logo=lu%3AGlobe&amp;logoColor=ffffff&amp;mode=light"></picture></a>
         <a href="https://www.linkedin.com/in/abnerjs/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://shieldcn.dev/badge/LinkedIn-0A66C2.svg?size=default&amp;logo=ri%3ABsLinkedin&amp;logoColor=ffffff&amp;mode=dark"><img alt="badge" src="https://shieldcn.dev/badge/LinkedIn-0A66C2.svg?logo=ri%3ABsLinkedin&amp;logoColor=ffffff&amp;mode=light"></picture></a>
     <a href="mailto:abner.js05@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="https://shieldcn.dev/badge/Gmail-D14836.svg?size=default&amp;logo=gmail&amp;logoColor=ffffff&amp;mode=dark"><img alt="badge" src="https://shieldcn.dev/badge/Gmail-D14836.svg?logo=gmail&amp;logoColor=ffffff&amp;mode=light"></picture></a>
-        <a href="https://www.instagram.com/abnerjs.dev/"><img alt="badge" src="https://shieldcn.dev/badge/Instagram-abnerjs.dev-abcde3.svg?variant=secondary&amp;size=default&amp;logo=instagram&amp;gradient=f9ce34%2Cee2a7b%2C6228d7"></a>
+        <a href="https://www.instagram.com/abnerjs.dev/"><img alt="badge" src="https://shieldcn.dev/badge/Instagram-abcde3.svg?variant=secondary&amp;size=default&amp;logo=instagram&amp;gradient=f9ce34%2Cee2a7b%2C6228d7"></a>
     </div>
 </div>
 
